@@ -1,0 +1,33 @@
+# Checks every pull request: its title follows the rule in CONTRIBUTING.md and its description
+# names the issue it belongs to. It reads the title and the description only; it runs no code
+# from the pull request and has no permissions.
+name: pr-checks
+
+on:
+  pull_request:
+    types: [opened, edited, reopened, synchronize]
+
+permissions: {}
+
+jobs:
+  title-and-issue:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Title and issue
+        env:
+          TITLE: ${{ github.event.pull_request.title }}
+          BODY: ${{ github.event.pull_request.body }}
+        run: |
+          ok=0
+          rule='^(feat|fix|docs|chore|ci)(\([a-z0-9-]+\))?!?: [a-z0-9].*[^.]$'
+          if [[ ! "$TITLE" =~ $rule ]]; then
+            echo "::error::The title must look like 'type(scope): what it does' (see CONTRIBUTING.md)"; ok=1
+          fi
+          if [ "${#TITLE}" -gt 72 ]; then
+            echo "::error::The title has ${#TITLE} characters; the most is 72"; ok=1
+          fi
+          if ! grep -qiE '(closes|fixes|resolves|part of|refs) #[0-9]+' <<<"$BODY"; then
+            echo "::error::The description must name its issue, for example 'Closes #12'"; ok=1
+          fi
+          exit $ok

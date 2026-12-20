@@ -3,12 +3,43 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Shikata Academy — turn your class into an adventure</title>
-  <meta name="description" content="A classroom role-playing game for teachers: every pupil has a character that grows with good work. Free, for any subject, and built in the open. Follow the roadmap.">
-  <meta property="og:title" content="Shikata Academy">
-  <meta property="og:description" content="Turn your class into an adventure. A role-playing game for teachers, for any subject.">
-  <meta property="og:image" content="https://shikata-academy.com/assets/icon-512.png">
+  <title>Shikata Academy — a classroom role-playing game for teachers</title>
+  <meta name="description" content="A classroom role-playing game for teachers: every pupil has a character that grows with good work. For any subject, in primary and secondary school.">
+  <link rel="canonical" href="https://shikata-academy.com/">
+  <meta property="og:site_name" content="Shikata Academy">
+  <meta property="og:title" content="Shikata Academy — turn your class into an adventure">
+  <meta property="og:description" content="A role-playing game for teachers, for any subject, in primary and secondary school.">
+  <meta property="og:url" content="https://shikata-academy.com/">
   <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:image" content="https://shikata-academy.com/assets/share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The Shikata Academy crest next to the words: turn your class into an adventure">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://shikata-academy.com/#project",
+        "name": "Shikata Academy",
+        "url": "https://shikata-academy.com/",
+        "logo": "https://shikata-academy.com/assets/icon-512.png",
+        "description": "A classroom role-playing game for teachers, for any subject, in primary and secondary school."
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://shikata-academy.com/#website",
+        "name": "Shikata Academy",
+        "url": "https://shikata-academy.com/",
+        "inLanguage": "en",
+        "publisher": { "@id": "https://shikata-academy.com/#project" }
+      }
+    ]
+  }
+  </script>
   <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/icon-512.png">
   <link rel="stylesheet" href="styles.css">
@@ -65,8 +96,7 @@
       <ul class="cards three">
         <li>
           <h3>Made by a teacher, for teachers</h3>
-          <p>It was born in a real classroom and is used there in real lessons. There is no aim of
-            earning money from it.</p>
+          <p>It was born in a real classroom and is used there in real lessons.</p>
         </li>
         <li>
           <h3>Children's privacy first</h3>
@@ -104,10 +134,17 @@
 
   <footer class="wrap footer">
     <img src="assets/icon.svg" width="40" height="40" alt="">
-    <p>Shikata Academy is a non-profit project by a primary-school teacher and a friend who builds
-      the platform. This website uses no cookies and no trackers.</p>
+    <p>Shikata Academy is a project by a teacher and a friend who builds the platform, for
+      primary and secondary schools. This website uses no cookies. Visits are counted without
+      identifying anyone.</p>
   </footer>
 
   <script src="app.js" defer></script>
+  <!-- Counts visits without cookies and without identifying anyone (GoatCounter). The script is
+       pinned: the browser refuses it if it ever differs from this exact version. -->
+  <script data-goatcounter="https://shikata-academy.goatcounter.com/count"
+          async src="https://gc.zgo.at/count.v5.js"
+          crossorigin="anonymous"
+          integrity="sha384-atnOLvQb9t+jTSipvd75X2yginT4PjVbqDdlJAmxMm+wYElFmeR6EmLP5bYeoRVQ"></script>
 </body>
 </html>
