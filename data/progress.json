@@ -2,15 +2,15 @@
   "updated": "2026-12-20",
   "phases": {
     "F1": {
-      "total": 26,
-      "closed": 1
+      "total": 33,
+      "closed": 13
     },
     "F2": {
       "total": 43,
       "closed": 0
     },
     "F3": {
-      "total": 25,
+      "total": 29,
       "closed": 0
     },
     "F4": {
@@ -34,5 +34,11 @@
       "closed": 0
     }
   },
-  "notes": []
+  "notes": [
+    {
+      "date": "2026-12-20",
+      "phase": "F1",
+      "text": "The project now has a public website where anyone can follow its progress."
+    }
+  ]
 }
