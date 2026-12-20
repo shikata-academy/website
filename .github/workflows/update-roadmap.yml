@@ -1,11 +1,11 @@
-# Refreshes data/progress.json once an hour from the private game repository (numbers per milestone
+# Refreshes data/progress.json once a day from the private game repository (numbers per milestone
 # and hand-written public notes only: see tools/update_progress.py). Needs the repository secret
 # ROADMAP_TOKEN: a fine-grained token, read-only, for the private repository's issues.
 name: update-roadmap
 
 on:
   schedule:
-    - cron: "17 * * * *"   # every hour, at minute 17
+    - cron: "17 5 * * *"   # every day, 05:17 UTC
   workflow_dispatch:
 
 permissions:
