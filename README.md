@@ -3,7 +3,12 @@
 The public website of Shikata Academy, a classroom role-playing game for teachers:
 **https://shikata-academy.com**
 
-Plain HTML, CSS and JavaScript. No build step, no dependencies, no cookies, no trackers.
+Plain HTML, CSS and JavaScript. No build step, no dependencies, no cookies, no adverts.
+
+Visits are counted with [GoatCounter](https://www.goatcounter.com): how many, which page, which
+site sent the visitor, country, and kind of device. It stores nothing in the visitor's browser
+and keeps no IP address, so nobody is identified. It is the only thing on the page that comes
+from another site, and it is pinned to one exact version.
 GitHub Pages serves this repository as it is.
 
 | File | What |
@@ -13,7 +18,10 @@ GitHub Pages serves this repository as it is.
 | `data/progress.json` | Steps done per stage and short notes. **Generated**, do not edit |
 | `tools/update_progress.py` | Reads the progress from the project's work list |
 | `.github/workflows/update-roadmap.yml` | Runs that script every hour |
-| `assets/` | The crest (original drawing; free to use for Shikata Academy) |
+| `robots.txt`, `sitemap.xml`, `404.html` | What search engines read, and the page shown for a wrong address |
+| `CONTRIBUTING.md` | How a change gets in: issue, pull request, approval |
+| `.github/workflows/pr-checks.yml` | Checks the title and the issue of every pull request |
+| `assets/` | The crest (original drawing; free to use for Shikata Academy) and the picture shown when the page is shared |
 
 ## See it on your computer
 

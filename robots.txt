@@ -1,0 +1,5 @@
+# Everything on this site is public and may be read by search engines.
+User-agent: *
+Allow: /
+
+Sitemap: https://shikata-academy.com/sitemap.xml
