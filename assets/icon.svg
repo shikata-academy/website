@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Shikata Academy icon. Original drawing, 20 Dec 2026; no third-party artwork. Licence: brand/README.md -->
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0" stop-color="#232733"/>
+      <stop offset="1" stop-color="#0d0f12"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3d77a"/>
+      <stop offset="1" stop-color="#b8902a"/>
+    </linearGradient>
+    <clipPath id="shield">
+      <path d="M106,92 H406 V278 C406,368 334,418 256,452 C178,418 106,368 106,278 Z"/>
+    </clipPath>
+  </defs>
+
+  <rect width="512" height="512" fill="url(#bg)"/>
+
+  <!-- Shield quartered in the four house colours -->
+  <g clip-path="url(#shield)">
+    <rect x="96"  y="82"  width="160" height="186" fill="#9e1f1f"/>
+    <rect x="256" y="82"  width="160" height="186" fill="#3b6f9c"/>
+    <rect x="96"  y="268" width="160" height="200" fill="#277a4c"/>
+    <rect x="256" y="268" width="160" height="200" fill="#5c0c96"/>
+  </g>
+  <path d="M106,92 H406 V278 C406,368 334,418 256,452 C178,418 106,368 106,278 Z"
+        fill="none" stroke="url(#gold)" stroke-width="14" stroke-linejoin="round"/>
+
+  <!-- Twenty-sided die -->
+  <g stroke="url(#gold)" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+    <polygon points="256,176 333,220.5 333,309.5 256,354 179,309.5 179,220.5" fill="#15181f"/>
+    <polygon points="256,206 306,294 206,294" fill="#1f2430"/>
+    <path d="M256,206 L256,176 M256,206 L333,220.5 M256,206 L179,220.5
+             M306,294 L333,220.5 M306,294 L333,309.5 M306,294 L256,354
+             M206,294 L256,354 M206,294 L179,309.5 M206,294 L179,220.5" fill="none"/>
+  </g>
+  <!-- Merit star on the die's face -->
+  <polygon fill="url(#gold)"
+           points="256,238 262.6,255.9 281.7,256.6 266.6,268.4 271.9,286.7 256,276 240.1,286.7 245.4,268.4 230.3,256.6 249.4,255.9"/>
+
+  <!-- Sparkles -->
+  <path fill="url(#gold)" d="M412,58 Q416,84 442,88 Q416,92 412,118 Q408,92 382,88 Q408,84 412,58 Z"/>
+  <path fill="url(#gold)" opacity="0.85" d="M92,392 Q94.5,407 110,410 Q94.5,413 92,428 Q89.5,413 74,410 Q89.5,407 92,392 Z"/>
+</svg>

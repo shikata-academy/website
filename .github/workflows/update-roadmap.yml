@@ -1,0 +1,35 @@
+# Refreshes data/progress.json once a day from the private game repository (numbers per milestone
+# and hand-written public notes only: see tools/update_progress.py). Needs the repository secret
+# ROADMAP_TOKEN: a fine-grained token, read-only, for the private repository's issues.
+name: update-roadmap
+
+on:
+  schedule:
+    - cron: "17 5 * * *"   # every day, 05:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: update-roadmap
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read progress
+        env:
+          ROADMAP_TOKEN: ${{ secrets.ROADMAP_TOKEN }}
+        run: |
+          if [ -z "$ROADMAP_TOKEN" ]; then echo "::error::Secret ROADMAP_TOKEN is not set"; exit 1; fi
+          python3 tools/update_progress.py
+      - name: Publish if something changed
+        run: |
+          if git diff --quiet -- data/progress.json; then echo "nothing new"; exit 0; fi
+          git config user.name "roadmap-bot"
+          git config user.email "roadmap-bot@users.noreply.github.com"
+          git add data/progress.json
+          git commit -m "chore(roadmap): update progress"
+          git push

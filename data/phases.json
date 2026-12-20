@@ -1,0 +1,62 @@
+[
+  {
+    "id": "F0",
+    "title": "The game is safe and written down",
+    "summary": "The teacher's original game is preserved, and every rule is described so nothing gets lost on the way.",
+    "goals": ["The original game kept safe, exactly as it is", "Every rule, spell and prize written down", "A plan for the platform: simple, private and cheap to run"],
+    "done": true,
+    "notes": [
+      {"date": "2026-12-02", "text": "The original game is preserved and all its rules are written down."},
+      {"date": "2026-12-20", "text": "The project has a name, a home (shikata-academy.com) and a crest."},
+      {"date": "2026-12-20", "text": "The whole roadmap is split into small steps, so progress can be followed here."}
+    ]
+  },
+  {
+    "id": "F1",
+    "title": "Play from any classroom",
+    "summary": "The same game, online: the teacher logs in from any classroom computer, with no file to carry around.",
+    "goals": ["Log in and find the class as it was left", "Keeps working if the school network drops", "Real names never leave the teacher's computer"]
+  },
+  {
+    "id": "F2",
+    "title": "Rules you can trust",
+    "summary": "Every rule of the game is checked automatically, with fair dice, so the game behaves the same way every time.",
+    "goals": ["Every rule tested against the original game", "New spells, potions and prizes added without touching the code", "A simulator to check that the game stays balanced"]
+  },
+  {
+    "id": "F3",
+    "title": "A new app for the projector",
+    "summary": "A new look, made to be read from the back of the classroom and used with one hand free.",
+    "goals": ["Clear screens for a big classroom display", "Undo the last action", "Works without network during a lesson"]
+  },
+  {
+    "id": "F4",
+    "title": "More teachers, safely",
+    "summary": "A few teachers from other schools are invited, and no school can ever see another school's classes.",
+    "goals": ["First lesson in under 30 minutes for a new teacher", "Original spells, objects and cards", "Spanish and Catalan complete"]
+  },
+  {
+    "id": "F5",
+    "title": "Challenges for any subject",
+    "summary": "Teachers prepare the scenes of a lesson inside the tool, reuse them and share them.",
+    "goals": ["A library of challenges with levels", "Example packs for English and mathematics", "Share a pack with another teacher"]
+  },
+  {
+    "id": "F6",
+    "title": "Character classes and teamwork",
+    "summary": "Healers, fighters and mages: each kind of character has its own abilities, so a team needs everyone.",
+    "goals": ["Characters with different strengths", "Team challenges that need a mix of roles", "Nobody loses what they already earned"]
+  },
+  {
+    "id": "F7",
+    "title": "Insights for the teacher",
+    "summary": "The teacher sees what each pupil is good at and which challenges engage the class. Private to that teacher.",
+    "goals": ["Results by skill, over time", "Which kinds of challenge work for the class", "Visible only to the class's own teacher"]
+  },
+  {
+    "id": "F8",
+    "title": "Open beta",
+    "summary": "About a hundred teachers anywhere in the world try it and tell us what is missing.",
+    "goals": ["Sign up on this website", "Feedback collected and answered", "Decide together how the project is kept alive"]
+  }
+]

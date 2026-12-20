@@ -1,0 +1,38 @@
+{
+  "updated": "2026-12-20",
+  "phases": {
+    "F1": {
+      "total": 26,
+      "closed": 1
+    },
+    "F2": {
+      "total": 43,
+      "closed": 0
+    },
+    "F3": {
+      "total": 25,
+      "closed": 0
+    },
+    "F4": {
+      "total": 17,
+      "closed": 0
+    },
+    "F5": {
+      "total": 10,
+      "closed": 0
+    },
+    "F6": {
+      "total": 8,
+      "closed": 0
+    },
+    "F7": {
+      "total": 7,
+      "closed": 0
+    },
+    "F8": {
+      "total": 8,
+      "closed": 0
+    }
+  },
+  "notes": []
+}

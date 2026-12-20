@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shikata Academy — turn your class into an adventure</title>
+  <meta name="description" content="A classroom role-playing game for teachers: every pupil has a character that grows with good work. Free, for any subject, and built in the open. Follow the roadmap.">
+  <meta property="og:title" content="Shikata Academy">
+  <meta property="og:description" content="Turn your class into an adventure. A role-playing game for teachers, for any subject.">
+  <meta property="og:image" content="https://shikata-academy.com/assets/icon-512.png">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icon-512.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#roadmap">Skip to the roadmap</a>
+
+  <header class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">A classroom role-playing game for teachers</p>
+        <h1>Turn your class into an adventure</h1>
+        <p class="lead">In Shikata Academy every pupil has a character that grows when they work
+          well. The class rolls dice, wins battles and spins for rewards together on the classroom
+          screen, in any subject.</p>
+        <p class="status"><span class="dot" aria-hidden="true"></span>
+          In the making. Not open to new teachers yet: follow the progress below.</p>
+        <p><a class="button" href="#roadmap">See the roadmap</a></p>
+      </div>
+      <img class="crest" src="assets/icon.svg" width="320" height="320"
+           alt="The Shikata Academy crest: a shield in four colours with a golden twenty-sided die">
+    </div>
+  </header>
+
+  <main>
+    <section class="wrap" aria-labelledby="how">
+      <h2 id="how">How it works</h2>
+      <ul class="cards">
+        <li>
+          <h3>Good work makes characters grow</h3>
+          <p>Pupils earn merit points for effort, teamwork and progress. Points become rewards:
+            coins, potions and collectible cards.</p>
+        </li>
+        <li>
+          <h3>One screen, the whole class</h3>
+          <p>The teacher runs the game on the classroom projector. Pupils need no device and no
+            account. They play with their voice, their work and the dice.</p>
+        </li>
+        <li>
+          <h3>Four houses, one team</h3>
+          <p>Phoenix, Pegasus, Leviathan and Kraken compete in dice contests and battles, and
+            every pupil's effort counts for their house.</p>
+        </li>
+        <li>
+          <h3>For any subject</h3>
+          <p>It began in an English class at a primary school. The game is a layer on top of the
+            lesson, so it fits languages, mathematics, science or anything else.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="wrap promise" aria-labelledby="promise">
+      <h2 id="promise">What we promise</h2>
+      <ul class="cards three">
+        <li>
+          <h3>Made by a teacher, for teachers</h3>
+          <p>It was born in a real classroom and is used there in real lessons. There is no aim of
+            earning money from it.</p>
+        </li>
+        <li>
+          <h3>Children's privacy first</h3>
+          <p>Pupils appear under nicknames. Real names stay locked on the teacher's computer and
+            are never readable on our servers.</p>
+        </li>
+        <li>
+          <h3>Built in the open</h3>
+          <p>This page shows what is done and what comes next, updated from the real work list
+            of the project.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="wrap" id="roadmap" aria-labelledby="roadmap-title">
+      <h2 id="roadmap-title">Roadmap</h2>
+      <p class="section-lead">Nine stages, one at a time. Each stage is finished only when it
+        works in a real classroom. The bars show how many of its steps are done.</p>
+      <p class="updated" id="updated" hidden></p>
+      <ol class="phases" id="phases">
+        <!-- Filled by app.js from data/phases.json and data/progress.json -->
+      </ol>
+      <noscript><p>The roadmap needs JavaScript to show live progress. The stages are: the game
+        preserved and described; play from any classroom; rules you can trust; a new app for the
+        projector; more teachers, safely; challenges for any subject; character classes and
+        teamwork; insights for the teacher; open beta.</p></noscript>
+    </section>
+
+    <section class="wrap" aria-labelledby="news-title">
+      <h2 id="news-title">Latest progress</h2>
+      <p class="section-lead">Short notes on what changed, in plain words, newest first.</p>
+      <ul class="news" id="news"></ul>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <img src="assets/icon.svg" width="40" height="40" alt="">
+    <p>Shikata Academy is a non-profit project by a primary-school teacher and a friend who builds
+      the platform. This website uses no cookies and no trackers.</p>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
