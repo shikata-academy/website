@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-22",
   "phases": {
     "F1": {
-      "total": 33,
+      "total": 34,
       "closed": 13
     },
     "F2": {
       "total": 43,
-      "closed": 0
+      "closed": 13
     },
     "F3": {
       "total": 29,
